@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body{
     background-color:#f2f2f2;
     font-family:Arial, sans-serif;
@@ -23,3 +24,30 @@ p{
 ul{
     font-size:18px;
 }
+=======
+body{
+    background-color:#f2f2f2;
+    font-family:Arial, sans-serif;
+}
+.container{
+    width:60%;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+h1{
+    color:darkblue;
+    text-align:center;
+}
+h2{
+    color:green;
+}
+p{
+    font-size:18px;
+}
+ul{
+    font-size:18px;
+}
+>>>>>>> 179565efb7e4aa61b5a5e0877842369a96ca5c64
